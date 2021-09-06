@@ -1,0 +1,1 @@
+# If you installed all required tools, look at this page in order to understand what you should change to customize the server.
